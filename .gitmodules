@@ -1,0 +1,3 @@
+[submodule "example_crypto"]
+	path = example_crypto
+	url = https://github.com/BlockCove/example_crypto.git
